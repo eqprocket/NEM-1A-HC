@@ -1,0 +1,3 @@
+
+# Ignore pico build directory
+pico_project/build
