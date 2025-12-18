@@ -1,0 +1,8 @@
+__pycache__
+*.pyc
+backend_log.txt
+node_modules
+*.db
+dist/
+uploads/
+*.zip
